@@ -1,0 +1,42 @@
+# Unity generated
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+
+# IDE
+.idea/
+.vs/
+*.csproj
+*.sln
+*.slnx
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Build output
+/Build/
+/Builds/
+/build_Data/
+/build.x86_64
+*.apk
+*.aab
+*.unitypackage
+
+# Runtime libs from builds
+/UnityPlayer.so
+/libdecor-0.so.0
+/libdecor-cairo.so
+
+# Burst compiler debug
+*_BurstDebugInformation_DoNotShip/
+
+# Debug symbols
+*.pidb
+*.pdb
+*.mdb
+
+# Crashlytics
+crashlytics-build.properties
